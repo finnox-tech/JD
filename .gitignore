@@ -1,0 +1,7 @@
+.DS_Store
+.idea/
+.vscode/
+/cat.jpg
+docs/*_tmp.html
+*.pdf
+*.html
